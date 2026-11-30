@@ -63,23 +63,23 @@ Interests:
 ## Languages
 <table>
   <tr>
-    <td><a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/></a></td>
-    <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/></a></td>
-    <td><a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/></a></td>
-    <td><a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/></a></td>
-    <td><a href="https://www.w3schools.com/css/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/></a></td>
-    <td><a href="https://graphql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="40"/></a></td>
-    <td><a href="https://www.json.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/json/json-original.svg" width="40"/></a></td>
+    <td><a href="https://www.java.com"><img alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" title="Java"/></a></td>
+    <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/></a></td>
+    <td><a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/></a></td>
+    <td><a href="https://www.w3.org/html/"><img alt="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" title="HTML5"/></a></td>
+    <td><a href="https://www.w3schools.com/css/"><img alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" title="CSS3"/></a></td>
+    <td><a href="https://graphql.org/"><img alt="GraphQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="40" title="GraphQL"/></a></td>
+    <td><a href="https://www.json.org/"><img alt="JSON" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/json/json-original.svg" width="40" title="JSON"/></a></td>
   </tr>
 </table>
 
 ## Frameworks & APIs
 <table>
   <tr>
-    <td><a href="https://angular.io"><img src="https://angular.io/assets/images/logos/angular/angular.svg" width="40"/></a></td>
-    <td><a href="https://spring.io/projects/spring-boot"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40"/></a></td>
-    <td><a href="https://quarkus.io"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/quarkus/quarkus-original.svg" width="40"/></a></td>
-    <td><a href="https://ionicframework.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg" width="40"/></a></td>
+    <td><a href="https://angular.io"><img alt="Angular" src="https://angular.io/assets/images/logos/angular/angular.svg" width="40" title="Angular"/></a></td>
+    <td><a href="https://spring.io/projects/spring-boot"><img alt="Spring Boot" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" title="Spring Boot"/></a></td>
+    <td><a href="https://quarkus.io"><img alt="Quarkus" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/quarkus/quarkus-original.svg" width="40" title="Quarkus"/></a></td>
+    <td><a href="https://ionicframework.com/"><img alt="Ionic" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg" width="40" title="Ionic"/></a></td>
     <td><a href="https://restfulapi.net/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" title="REST API"/></a></td>
   </tr>
 </table>
@@ -89,27 +89,27 @@ Interests:
   <tr>
     <td>
       <a href="https://www.mysql.com" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" alt="MySQL"/>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" alt="MySQL" title="MySQL"/>
       </a>
     </td>
     <td>
       <a href="https://www.postgresql.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL"/>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL" title="PostgreSQL"/>
       </a>
     </td>
     <td>
       <a href="https://www.oracle.com/database/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40" alt="Oracle"/>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40" alt="Oracle" title="Oracle"/>
       </a>
     </td>
 <td>
   <a href="https://www.phpmyadmin.net/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/phpmyadmin.svg" width="40" alt="phpMyAdmin"/>
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/phpmyadmin.svg" width="40" alt="phpMyAdmin" title="phpMyAdmin"/>
   </a>
 </td>
 <td>
   <a href="https://www.adminer.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/adminer.svg" width="40" alt="Adminer"/>
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/adminer.svg" width="40" alt="Adminer" title="Adminer"/>
   </a>
 </td>
 
@@ -127,7 +127,7 @@ Interests:
     </td>
     <td>
       <a href="https://jwt.io/" target="_blank" rel="noreferrer">
-        <img src="https://jwt.io/img/pic_logo.svg" alt="JWT" height="40"/>
+        <img src="https://jwt.io/img/pic_logo.svg" alt="JWT" height="40" title="JWT"/>
       </a>
     </td>
   </tr>
@@ -136,25 +136,25 @@ Interests:
 ## DevOps & Project Management tools
 <table>
   <tr>
-    <td><a href="https://gitlab.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="40"/></a></td>
-    <td><a href="https://github.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40"/></a></td>
-    <td><a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a></td>
-    <td><a href="https://www.jetbrains.com" target="_blank" rel="noreferrer"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" width="40" height="40"/></a></td>
-    <td><a href="https://www.jenkins.io"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40"/></a></td>
-    <td><a href="https://www.sonarqube.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sonarqube/sonarqube-original.svg" width="40"/></a></td>
+    <td><a href="https://gitlab.com"><img alt="GitLab" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="40" title="GitLab"/></a></td>
+    <td><a href="https://github.com"><img alt="GitHub" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" title="GitHub"/></a></td>
+    <td><a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" title="Git"/></a></td>
+    <td><a href="https://www.jetbrains.com" target="_blank" rel="noreferrer"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" width="40" height="40" title="JetBrains"/></a></td>
+    <td><a href="https://www.jenkins.io"><img alt="Jenkins" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40" title="Jenkins"/></a></td>
+    <td><a href="https://www.sonarqube.org/"><img alt="SonarQube" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sonarqube/sonarqube-original.svg" width="40" title="SonarQube"/></a></td>
     <td><a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40"/></a></td>
-    <td><a href="https://grafana.com"><img src="https://raw.githubusercontent.com/grafana/grafana/main/public/img/fav32.png" width="40"/></a></td>
-    <td><a href="https://prometheus.io"><img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Prometheus_software_logo.svg" width="40"/></a></td>
-    <td><a href="https://www.atlassian.com/jira"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" width="40"/></a></td>
+    <td><a href="https://grafana.com"><img alt="Grafana" src="https://raw.githubusercontent.com/grafana/grafana/main/public/img/fav32.png" width="40" title="Grafana"/></a></td>
+    <td><a href="https://prometheus.io"><img alt="Prometheus" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Prometheus_software_logo.svg" width="40" title="Prometheus"/></a></td>
+    <td><a href="https://www.atlassian.com/jira"><img alt="Jira" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" width="40" title="Jira"/></a></td>
   </tr>
 </table>
 
 ## Operating Systems
 <table>
   <tr>
-    <td><a href="https://www.ubuntu.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" width="40" height="40"/></a></td>
-    <td><a href="https://www.microsoft.com/en-us/windows" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows" width="40" height="40"/></a></td>
-    <td><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a></td>
+    <td><a href="https://www.ubuntu.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" width="40" height="40" title="Ubuntu"/></a></td>
+    <td><a href="https://www.microsoft.com/en-us/windows" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows" width="40" height="40" title="Windows"/></a></td>
+    <td><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40" title="Linux"/></a></td>
   </tr>
 </table>
 
@@ -163,7 +163,7 @@ Interests:
   <tr>
     <td>
       <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40"/>
+        <img alt="Bootstrap" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40" title="Bootstrap"/>
       </a>
     </td>
     <td>
@@ -178,12 +178,12 @@ Interests:
     </td>
     <td>
       <a href="https://www.figma.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="40"/>
+        <img alt="Figma" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="40" title="Figma"/>
       </a>
     </td>
     <td>
       <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg" width="40"/>
+        <img alt="Photoshop" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg" width="40" title="Photoshop"/>
       </a>
     </td>
   </tr>
