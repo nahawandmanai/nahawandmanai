@@ -198,7 +198,7 @@ Interests:
   <tr>
     <td>
       <a href="http://ude.my/UC-7425dd84-94c2-4e83-a596-ea1b54d24d3f" target="_blank" rel="noreferrer">
-        <img src="https://img.shields.io/badge/Angular_Signals_In_Depth_%28Angular_22%29-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Angular Signals In Depth (Angular 22) - Udemy"/>
+        <img src="https://img.shields.io/badge/Angular_Signals_In_Depth_%28Angular_22%29-DD0031?style=for-the-badge&logo=udemy&logoColor=white" alt="Angular Signals In Depth (Angular 22) - Udemy"/>
       </a>
     </td>
   </tr>
