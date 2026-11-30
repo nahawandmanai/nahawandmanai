@@ -24,6 +24,7 @@ Nahawand Manai
 Full Stack Developer
 Location: Tunisia
 Favorite Tech Stack: Angular • Java • Spring Boot • Quarkus
+Spoken Languages: Arabic • French • English
 Interests:
   - Clean Architecture
   - Scalable Applications
@@ -112,7 +113,7 @@ Interests:
   <tr>
     <td>
       <a href="https://www.keycloak.org/" target="_blank" rel="noreferrer">
-        <img src="https://www.keycloak.org/resources/images/keycloak_logo_480x108.png" alt="Keycloak" height="40"/>
+        <img src="https://www.keycloak.org/resources/images/icon.svg" alt="Keycloak" title="Keycloak" height="40"/>
       </a>
     </td>
     <td>
