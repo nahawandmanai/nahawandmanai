@@ -179,6 +179,27 @@ Interests:
   </tr>
 </table>
 
+## 🎓 Certifications
+<table>
+  <tr>
+    <td align="center">
+      <a href="http://ude.my/UC-dc33af77-81c6-4207-bff2-27b377a15464" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Figma_UI_UX_Design_Advanced-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Figma UI UX Design Advanced - Udemy"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="http://ude.my/UC-bd836337-1631-4668-af3d-ec2cf46da29d" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Figma_UI_UX_Design_Essentials-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Figma UI UX Design Essentials - Udemy"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="http://ude.my/UC-7425dd84-94c2-4e83-a596-ea1b54d24d3f" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Angular_Signals_In_Depth_%28Angular_22%29-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Angular Signals In Depth (Angular 22) - Udemy"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ---
 ## Connect With Me
