@@ -55,7 +55,7 @@ Interests:
 
 | Project | Contribution | Status |
 |---|---|---|
-| [Quarkus Antivirus](https://github.com/quarkiverse/quarkus-antivirus) (Quarkiverse) | [Reactive `scanAsync` API returning a Mutiny `Uni`, with docs and tests](https://github.com/quarkiverse/quarkus-antivirus/pull/124) | 🟢 CI passed · added to the [project contributors](https://github.com/quarkiverse/quarkus-antivirus#contributors-) |
+| [Quarkus Antivirus](https://github.com/quarkiverse/quarkus-antivirus) (Quarkiverse) | [Reactive `scanAsync` API returning a Mutiny `Uni`, with docs and tests](https://github.com/quarkiverse/quarkus-antivirus/pull/124) | ✅ Merged · listed in the [project contributors](https://github.com/quarkiverse/quarkus-antivirus#contributors-) |
 | [Spring Petclinic Microservices](https://github.com/spring-petclinic/spring-petclinic-microservices) | [Fix conflicting WebMVC/WebFlux dependencies in genai-service (Spring Boot 4)](https://github.com/spring-petclinic/spring-petclinic-microservices/pull/607) | 🟡 In review |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
