@@ -142,7 +142,7 @@ Interests:
     <td><a href="https://www.jetbrains.com" target="_blank" rel="noreferrer"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" width="40" height="40"/></a></td>
     <td><a href="https://www.jenkins.io"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40"/></a></td>
     <td><a href="https://www.sonarqube.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sonarqube/sonarqube-original.svg" width="40"/></a></td>
-    <td><a href="https://www.docker.com"><img src="https://techstack-generator.vercel.app/docker-icon.svg" width="40"/></a></td>
+    <td><a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/></a></td>
     <td><a href="https://grafana.com"><img src="https://raw.githubusercontent.com/grafana/grafana/main/public/img/fav32.png" width="40"/></a></td>
     <td><a href="https://prometheus.io"><img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Prometheus_software_logo.svg" width="40"/></a></td>
     <td><a href="https://www.atlassian.com/jira"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" width="40"/></a></td>
