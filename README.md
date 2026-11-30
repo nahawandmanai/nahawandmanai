@@ -113,7 +113,7 @@ Interests:
   <tr>
     <td>
       <a href="https://www.keycloak.org/" target="_blank" rel="noreferrer">
-        <img src="https://www.keycloak.org/resources/images/icon.svg" alt="Keycloak" title="Keycloak" height="40"/>
+        <img src="https://cdn.simpleicons.org/keycloak/00B8E3" alt="Keycloak" title="Keycloak" height="40"/>
       </a>
     </td>
     <td>
